@@ -1,0 +1,24 @@
+[project]
+name = "orangehrm-playright"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Bikash2623a", email = "bikashmehta012@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "playwright>=1.60.0",
+]
+
+[project.scripts]
+orangehrm-playright = "orangehrm_playright:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]
